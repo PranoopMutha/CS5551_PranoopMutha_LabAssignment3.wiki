@@ -52,7 +52,7 @@ As a first example, I have entered mother in the search key word and selected Ch
 
 **RegistrationPage WireFrame**
 
-<img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment3/blob/master/documentation/Yandex%20Hindi.PNG">
+<img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment3/blob/master/documentation/WireFrameRegistrationPAge.PNG">
 
 **MashUpPage WireFrame**
 
