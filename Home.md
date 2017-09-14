@@ -23,9 +23,8 @@ This is the Mashup Page which was built integrating the YouTube Data and the Yan
 
 **YouTube**
 We enter some search parameter in the Search Field and then click on Search. Then we get the top 10 trending videos related to the search parameter.
-<video width="320" height="240" controls>
-  <source src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment3/blob/master/documentation/You Tube Video.MP4" type="video/mp4">
-</video>
+
+
 
 **YandexTranslateDropDown**
 Once we enter some text in the search field, then we have an option to select the language which we want to translate. In this application, I have included 15 languages from the dropdown.
