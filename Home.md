@@ -6,7 +6,7 @@
 
 **Register Page**
 <p>Here the user enters the first name, last name, email id,user name and password and then click the register button. Once the user registers, he can login to the application.</p>
-<img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment3/blob/master/documentation/YYRegPage.PNG">
+<img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment3/blob/master/documentation/YYRegistrationPage.PNG">
 
 ### OAuth Login
 
