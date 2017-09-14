@@ -27,7 +27,7 @@ We enter some search parameter in the Search Field and then click on Search. The
 
 **YandexTranslateDropDown**
 Once we enter some text in the search field, then we have an option to select the language which we want to translate. In this application, I have included 15 languages from the dropdown.
-src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment3/blob/master/documentation/LanguageSelectionForTranslate.PNG">
+![](https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment3/blob/master/documentation/LanguageSelectionForTranslate.png)
 
 **YandexTranslate**
 As a first example, I have entered mother in the search key word and selected Chinese from the drop down and then click on translate. Then we get the Translated Search Parameter below the Translate button. I have attached the screen shots for four different languages (Chinese, Telugu, Kannada and Hindi)
