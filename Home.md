@@ -33,16 +33,16 @@ Once we enter some text in the search field, then we have an option to select th
 As a first example, I have entered mother in the search key word and selected Chinese from the drop down and then click on translate. Then we get the Translated Search Parameter below the Translate button. I have attached the screen shots for four different languages (Chinese, Telugu, Kannada and Hindi)
 
 1. **YandexTranslate - Chinese**
-<img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment3/blob/master/documentation/Yandex Chinese.png>
+<img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment3/blob/master/documentation/Yandex%20Chinese.PNG">
 
 2. **YandexTranslate - Telugu**
 <img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment3/blob/master/documentation/YandexTelugu.png">
 
 3. **YandexTranslate - Kannada**
-<img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment3/blob/master/documentation/Yandex Kannada.png">
+<img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment3/blob/master/documentation/Yandex%20Kannada.png">
 
 4. **YandexTranslate - Hindi**
-<img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment3/blob/master/documentation/Yandex Hindi.png">
+<img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment3/blob/master/documentation/Yandex%20Hindi.png">
 
 
 
