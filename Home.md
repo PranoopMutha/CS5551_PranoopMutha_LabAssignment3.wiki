@@ -36,7 +36,7 @@ As a first example, I have entered mother in the search key word and selected Ch
 <img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment3/blob/master/documentation/Yandex%20Chinese.PNG">
 
 2. **YandexTranslate - Telugu**
-<img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment3/blob/master/documentation/YandexTelugu.png">
+<img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment3/blob/master/documentation/YandexTelugu.PNG">
 
 3. **YandexTranslate - Kannada**
 <img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment3/blob/master/documentation/Yandex%20Kannada.png">
