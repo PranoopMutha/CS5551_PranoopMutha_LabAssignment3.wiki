@@ -47,6 +47,14 @@ As a first example, I have entered mother in the search key word and selected Ch
 4. **YandexTranslate - Hindi**
 <img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment3/blob/master/documentation/Yandex%20Hindi.PNG">
 
+**LoginPage WireFrame**
+<img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment3/blob/master/documentation/WireFrameLogin.PNG">
 
+**RegistrationPage WireFrame**
+<img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment3/blob/master/documentation/Yandex%20Hindi.PNG">
 
+**MashUpPage WireFrame**
+<img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment3/blob/master/documentation/WireFrameMainPage.PNG">
 
+**OAuth WireFrames**
+<img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment3/blob/master/documentation/WireFrameOAuthLogin.PNG">
