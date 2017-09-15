@@ -1,4 +1,20 @@
 ### YouTube YandeX MashUp Application
+**LoginPage WireFrame**
+
+<img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment3/blob/master/documentation/WireFrameLogin.PNG">
+
+**RegistrationPage WireFrame**
+
+<img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment3/blob/master/documentation/WireFrameRegistrationPage.PNG">
+
+**MashUpPage WireFrame**
+
+<img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment3/blob/master/documentation/WireFrameMainPage.PNG">
+
+**OAuth WireFrames**
+
+<img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment3/blob/master/documentation/WireFrameOAuthLogin.PNG">
+
 **Login Page**
 <p>A user can login to the application in  ways. First, the application username and password. Second, through Google Login,, Third, through Facebook Login. If the user doesn't have any one among them or user doesn't want to link his account in the social network, he can click on the register link.</p>
 <img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment3/blob/master/documentation/YYLoginPage.PNG">
@@ -46,22 +62,6 @@ As a first example, I have entered mother in the search key word and selected Ch
 
 4. **YandexTranslate - Hindi**
 <img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment3/blob/master/documentation/Yandex%20Hindi.PNG">
-
-**LoginPage WireFrame**
-<img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment3/blob/master/documentation/WireFrameLogin.PNG">
-
-**RegistrationPage WireFrame**
-
-<img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment3/blob/master/documentation/WireFrameRegistrationPage.PNG">
-
-**MashUpPage WireFrame**
-
-<img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment3/blob/master/documentation/WireFrameMainPage.PNG">
-
-**OAuth WireFrames**
-
-<img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment3/blob/master/documentation/WireFrameOAuthLogin.PNG">
-
 
 JSLint Screen Shots:
 Please find below the attached screen shots for the Yandex Translate API(YdxTranslate.js file)
