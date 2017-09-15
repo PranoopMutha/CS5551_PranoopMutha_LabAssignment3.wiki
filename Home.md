@@ -65,5 +65,5 @@ As a first example, I have entered mother in the search key word and selected Ch
 
 JSLint Screen Shots:
 Please find below the attached screen shots for the Yandex Translate API(YdxTranslate.js file)
-<img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment3/blob/master/documentation/JSTLint1.PNG">
+<img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment3/blob/master/documentation/JSLint1.PNG">
 <img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment3/blob/master/documentation/JSLint2.PNG">
